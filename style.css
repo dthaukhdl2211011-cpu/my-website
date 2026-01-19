@@ -1,0 +1,106 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+header {
+    background: #dc3f3f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav{
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+main {
+    padding: 20px;
+    background: white;
+    margin: 20px;
+}
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+
+.cards {
+    display: flex;              /* Xếp ngang */
+    justify-content: space-between;
+    gap: 20px;                  /* Khoảng cách giữa card */
+    flex-wrap: wrap;            /* Tự xuống hàng nếu màn nhỏ */
+}
+.card {
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 8px;
+    width: 30%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.card img {
+    width: 20%;
+    border-radius: 8px;
+}
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+/* Hộp đăng nhập góc trái */
+.auth-box {
+    position: fixed;      /* CỐ ĐỊNH TRÊN MÀN HÌNH */
+    top: 10px;            /* Cách trên 10px */
+    right: 10px;           /* Cách trái 10px */
+    z-index: 1000;        /* Luôn nổi trên */
+}
+
+.auth-box a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.auth-box a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* Ô tìm kiếm */
+.search-box {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.search-box input {
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #007bff;
+}
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+}

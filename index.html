@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang = "vi">
+<head>
+    <meta charset = "UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+function searchContent() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        let text = card.innerText.toLowerCase();
+        card.style.display = text.includes(input) ? "block" : "none";
+    });
+}
+</script>
+<div class="auth-box">
+    <a href="#">Đăng nhập</a>
+    <a href="#">Đăng ký</a>
+</div>
+
+<body>
+<header>
+    <h1>Bán xe online</h1>
+</header>
+
+<nav>
+    <a href="#">Trang chủ</a>
+    <a href="#">Giới thiệu</a>
+    <a href="#">Liên hệ</a>
+</nav>
+
+
+<div class="search-box">
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Tìm kiếm dịch vụ..."
+        onkeyup="searchContent()"
+    >
+</div>
+   
+<main>
+    <h1></h1>
+    <p></p>
+    <h2 class="title">Dịch vụ</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="images/innova.jpg">
+            <h3>toyota innova</h3>
+            <p>1.100.000.000</p>
+        </div>
+
+        <div class="card">
+            <img src="images/xpander.jpg">
+            <h3>xpander</h3>
+            <p>700.000.000</p>
+        </div>
+
+        <div class="card">
+            <img src="images/veloz.jpg">
+            <h3>veloz</h3>
+            <p>750.000.000</p>
+        </div>
+    </div>
+
+</main>
+<footer>
+    <p>© 2026</p>
+</footer>
+</body>
+</html>
